@@ -46,7 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Suspense>
               <div className="flex items-center gap-2">
                 <Show when="signed-out">
-                  <SignInButton mode="modal">
+                  <SignInButton mode="modal" forceRedirectUrl="/dashboard">
                     <Button variant="ghost" className="hidden text-[#b4c4b9] hover:bg-white/10 sm:inline-flex">Sign in</Button>
                   </SignInButton>
                 </Show>

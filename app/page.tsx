@@ -31,7 +31,7 @@ export default function Home() {
               go wherever you do.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <SignUpButton mode="modal">
+              <SignUpButton mode="modal" forceRedirectUrl="/dashboard">
                 <Button className="h-12 rounded-lg bg-[#eef2ea] px-5 text-base text-[#0e1411] hover:bg-white">
                   Shorten a link <ArrowRight />
                 </Button>
